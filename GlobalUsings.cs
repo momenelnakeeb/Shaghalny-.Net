@@ -1,0 +1,13 @@
+global using Microsoft.EntityFrameworkCore;
+global using Microsoft.AspNetCore.Mvc;
+global using Microsoft.AspNetCore.Authorization;
+global using System.ComponentModel.DataAnnotations;
+global using System.Security.Claims;
+global using AutoMapper;
+global using ShaghalnyAPI.Models;
+global using ShaghalnyAPI.Models.Enums;
+global using ShaghalnyAPI.Data;
+global using ShaghalnyAPI.Data.Repositories;
+global using ShaghalnyAPI.Services.Interfaces;
+global using ShaghalnyAPI.Services;
+global using ShaghalnyAPI.Configuration;

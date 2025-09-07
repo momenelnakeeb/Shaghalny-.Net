@@ -1,0 +1,6 @@
+@ShaghalnyAPI_HostAddress = http://localhost:5164
+
+GET {{ShaghalnyAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
